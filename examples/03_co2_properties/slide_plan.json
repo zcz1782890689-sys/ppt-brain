@@ -1,0 +1,148 @@
+{
+  "topic": "二氧化碳的性质与用途",
+  "subject": "初中化学",
+  "profile": "chemistry-junior",
+  "slides": [
+    {
+      "no": 1,
+      "kind": "cover",
+      "section": "",
+      "title": "二氧化碳的性质与用途",
+      "subtitle": "从灭火器到冰镇汽水",
+      "meta": ["人教版 九年级上册 第六单元", "核心物质：CO₂", "方法：实验—现象—性质—用途"],
+      "targets": [],
+      "steps": []
+    },
+    {
+      "no": 2,
+      "kind": "situation",
+      "section": "情境与问题",
+      "title": "灭火器与汽水，为什么都有 CO₂？",
+      "lead": "二氧化碳是空气的成分之一，也是生活中常见的灭火剂和汽水气体。",
+      "steps": [
+        {"click": 1, "group": "observe", "content": "现象：灭火器喷出的 CO₂ 能灭火，汽水打开后冒出大量气泡"},
+        {"click": 2, "group": "ask", "content": "追问：这些用途分别利用了 CO₂ 的什么性质？"}
+      ],
+      "targets": ["T3"],
+      "revisit": true,
+      "evidence": true,
+      "problem_type": "引入性",
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "先让学生说用途，再追问背后的性质，避免直接把性质结论投出。"
+    },
+    {
+      "no": 3,
+      "kind": "experiment",
+      "section": "探究与建构",
+      "title": "倾倒 CO₂：蜡烛为什么由低到高熄灭？",
+      "lead": "把 CO₂ 沿烧杯内壁缓慢倾倒，观察两支蜡烛的熄灭顺序。",
+      "steps": [
+        {"click": 1, "group": "phenomenon", "content": "现象：下层蜡烛先熄灭，上层蜡烛后熄灭"},
+        {"click": 2, "group": "analysis", "content": "分析：CO₂ 密度比空气大，且不支持燃烧"},
+        {"click": 3, "group": "conclusion", "content": "结论：利用 CO₂ 密度大且不支持燃烧的性质，可用来灭火"}
+      ],
+      "targets": ["T1"],
+      "revisit": true,
+      "evidence": true,
+      "problem_type": "探究性",
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "先出现熄灭顺序，再分析密度与不支持燃烧，最后给出灭火用途。"
+    },
+    {
+      "no": 4,
+      "kind": "experiment",
+      "section": "探究与建构",
+      "title": "石蕊变红：是 CO₂ 还是碳酸？",
+      "lead": "把 CO₂ 通入滴有紫色石蕊的水中，再加热观察颜色变化。",
+      "steps": [
+        {"click": 1, "group": "phenomenon", "content": "现象：通入 CO₂ 后溶液变红，加热后红色褪去、恢复紫色"},
+        {"click": 2, "group": "analysis", "content": "分析：CO₂ 与水反应生成碳酸，碳酸使石蕊变红"},
+        {"click": 3, "group": "evidence", "content": "证据：干燥石蕊纸花遇 CO₂ 不变红，说明 CO₂ 本身不能使石蕊变红"},
+        {"click": 4, "group": "conclusion", "content": "结论：CO₂ + H₂O = H₂CO₃，碳酸不稳定，受热容易分解"}
+      ],
+      "targets": ["T2"],
+      "revisit": true,
+      "evidence": true,
+      "problem_type": "探究性",
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "用干燥石蕊纸花作为反例，打破“CO₂ 使石蕊变红”的错误前概念。"
+    },
+    {
+      "no": 5,
+      "kind": "content",
+      "section": "探究与建构",
+      "title": "CO₂ 还能与石灰水反应",
+      "lead": "CO₂ 通入澄清石灰水，石灰水变浑浊。",
+      "steps": [
+        {"click": 1, "group": "phenomenon", "content": "现象：澄清石灰水变浑浊"},
+        {"click": 2, "group": "equation", "content": "反应：CO₂ + Ca(OH)₂ = CaCO₃↓ + H₂O"},
+        {"click": 3, "group": "application", "content": "应用：检验 CO₂ 气体，也能解释久置石灰水变浑浊"}
+      ],
+      "targets": ["T1", "T3"],
+      "revisit": true,
+      "evidence": false,
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "现象、方程式、应用分步出现，强调“变浑浊”是检验 CO₂ 的证据。"
+    },
+    {
+      "no": 6,
+      "kind": "exercise",
+      "section": "探究与建构",
+      "title": "随堂练：用性质解释现象",
+      "lead": "先独立判断，再说出依据的性质。",
+      "steps": [
+        {"click": 1, "group": "q1", "content": "题1 倾倒 CO₂ 时蜡烛熄灭，说明 CO₂ 密度比空气小。"},
+        {"click": 2, "group": "q1_ans", "content": "答案：错误。蜡烛由低到高熄灭，说明 CO₂ 密度比空气大。"},
+        {"click": 3, "group": "q2", "content": "题2 CO₂ 能使干燥石蕊纸花变红。"},
+        {"click": 4, "group": "q2_ans", "content": "答案：错误。CO₂ 本身不能使石蕊变红，遇水生成碳酸后才变红。"},
+        {"click": 5, "group": "q3", "content": "题3 向澄清石灰水通入 CO₂，溶液变浑浊，可用来检验 CO₂。"},
+        {"click": 6, "group": "q3_ans", "content": "答案：正确。生成难溶于水的 CaCO₃，溶液变浑浊。"}
+      ],
+      "targets": ["T1", "T2", "T3"],
+      "revisit": true,
+      "evidence": true,
+      "problem_type": "诊断性",
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "三题分别诊断密度、石蕊变色的变量、石灰水检验；答案逐题点击出现。"
+    },
+    {
+      "no": 7,
+      "kind": "ending",
+      "section": "",
+      "title": "从性质到用途，证据让知识更可靠",
+      "subtitle": "下一节：二氧化碳与温室效应、自然界的碳循环",
+      "targets": [],
+      "steps": []
+    }
+  ]
+}

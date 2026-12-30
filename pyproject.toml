@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ppt-brain"
+version = "0.1.0"
+description = "Lesson-design and python-pptx validation rules for chemistry teaching"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "张昌正" }]
+keywords = ["chemistry", "lesson-plan", "pptx", "python-pptx", "education", "validation"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Education",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Education",
+]
+dependencies = ["python-pptx>=1.0"]
+
+[project.scripts]
+pptbrain = "pptbrain.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pptbrain*"]

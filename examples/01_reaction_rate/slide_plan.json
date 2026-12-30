@@ -1,0 +1,122 @@
+{
+  "topic": "化学反应的速率",
+  "subject": "高中化学",
+  "profile": "chemistry-highschool",
+  "slides": [
+    {
+      "no": 1,
+      "kind": "cover",
+      "section": "",
+      "title": "化学反应的速率",
+      "subtitle": "第一课时 · 从气泡快慢到证据推理",
+      "meta": ["人教版 必修第二册 第六章", "核心概念：反应快慢的定量表达", "方法：变量控制与对照实验"],
+      "targets": [],
+      "steps": []
+    },
+    {
+      "no": 2,
+      "kind": "situation",
+      "section": "情境与问题",
+      "title": "一瓶双氧水，为什么在两个地方“不一样”？",
+      "lead": "伤口上迅速冒泡，瓶子里几乎看不见变化。",
+      "steps": [
+        {"click": 1, "group": "observe", "content": "现象：伤口处迅速产生气泡，瓶内双氧水变化缓慢"},
+        {"click": 2, "group": "ask", "content": "追问：是哪些条件改变了双氧水分解的快慢？"}
+      ],
+      "targets": ["T1"],
+      "revisit": true,
+      "evidence": true,
+      "problem_type": "引入性",
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "从生活经验切入，先让学生说出“快慢不同”，不急着给结论。"
+    },
+    {
+      "no": 3,
+      "kind": "experiment",
+      "section": "探究与建构",
+      "title": "设计对照实验：哪些条件让反应更快？",
+      "lead": "只改变一个变量，其余条件保持一致。",
+      "steps": [
+        {"click": 1, "group": "phenomenon", "content": "现象：加入催化剂后，试管内气泡明显增多、变快"},
+        {"click": 2, "group": "analysis", "content": "分析：催化剂降低反应活化能，反应速率加快"},
+        {"click": 3, "group": "evidence", "content": "证据：温度升高，出现相同气泡量所需时间更短"},
+        {"click": 4, "group": "conclusion", "content": "结论：浓度、温度、催化剂都能影响反应速率"}
+      ],
+      "targets": ["T2"],
+      "revisit": true,
+      "evidence": true,
+      "problem_type": "探究性",
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "先出现现象，再点击分析，最后给出证据与结论；不要把答案一次投出。"
+    },
+    {
+      "no": 4,
+      "kind": "content",
+      "section": "探究与建构",
+      "title": "怎样用数学语言描述“快慢”？",
+      "lead": "化学反应速率用单位时间内反应物或生成物浓度的变化表示。",
+      "steps": [
+        {"click": 1, "group": "definition", "content": "定义：v = Δc / Δt，单位常用 mol·L⁻¹·s⁻¹ 或 mol·L⁻¹·min⁻¹"},
+        {"click": 2, "group": "meaning", "content": "理解：Δc 取浓度变化的绝对值，Δt 是变化所用时间"},
+        {"click": 3, "group": "trap", "content": "易错：不能用反应物的“物质的量”直接代替浓度变化"}
+      ],
+      "targets": ["T1", "T3"],
+      "revisit": true,
+      "evidence": false,
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "强调 Δc 是浓度变化而非物质的量；让学生回到双氧水情境说明“单位时间”。"
+    },
+    {
+      "no": 5,
+      "kind": "exercise",
+      "section": "探究与建构",
+      "title": "随堂练：判断下列说法的快慢含义",
+      "lead": "先独立判断，再与同桌交换理由。",
+      "steps": [
+        {"click": 1, "group": "q1", "content": "题1 相同时间内，生成 O₂ 的体积越大，反应一定越快。"},
+        {"click": 2, "group": "q1_ans", "content": "答案：不一定。还需要控制温度、压强等条件相同。"},
+        {"click": 3, "group": "q2", "content": "题2 用 v = Δc / Δt 比较速率时，必须统一时间单位。"},
+        {"click": 4, "group": "q2_ans", "content": "答案：正确。单位不同要先换算，再比较数值。"}
+      ],
+      "targets": ["T1", "T3"],
+      "revisit": true,
+      "evidence": true,
+      "problem_type": "诊断性",
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "第1题故意给出“一定”的绝对化表述，让学生用控制变量的反例修正。"
+    },
+    {
+      "no": 6,
+      "kind": "ending",
+      "section": "",
+      "title": "把“快慢”说清楚，也要拿证据",
+      "subtitle": "下一节：影响化学反应速率的因素及其微观解释",
+      "targets": [],
+      "steps": []
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "topic": "乙醇与乙酸",
+  "subject": "高中化学",
+  "profile": "chemistry-highschool",
+  "slides": [
+    {
+      "no": 1,
+      "kind": "cover",
+      "section": "",
+      "title": "乙醇与乙酸",
+      "subtitle": "从厨房里的料酒与食醋说起",
+      "meta": ["人教版 必修第二册 第七章", "核心概念：羟基与羧基", "方法：结构—性质—用途"],
+      "targets": [],
+      "steps": []
+    },
+    {
+      "no": 2,
+      "kind": "situation",
+      "section": "情境与问题",
+      "title": "料酒与食醋，藏着哪些化学秘密？",
+      "lead": "做鱼时加料酒去腥，水壶里的水垢用食醋浸泡后逐渐消失。",
+      "steps": [
+        {"click": 1, "group": "observe", "content": "现象：料酒受热挥发，鱼腥味减弱；食醋浸泡后水垢逐渐减少"},
+        {"click": 2, "group": "ask", "content": "追问：乙醇和乙酸分别发生了什么变化？"}
+      ],
+      "targets": ["T3"],
+      "revisit": true,
+      "evidence": true,
+      "problem_type": "引入性",
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "让学生先描述现象，再把“去腥”和“除垢”分别对应到乙醇和乙酸。"
+    },
+    {
+      "no": 3,
+      "kind": "content",
+      "section": "探究与建构",
+      "title": "乙醇：羟基决定了它的哪些性质？",
+      "lead": "乙醇分子式为 C₂H₆O，结构简式 C₂H₅OH，官能团为羟基 —OH。",
+      "steps": [
+        {"click": 1, "group": "structure", "content": "结构：羟基 —OH 与中等活泼的金属钠反应，放出 H₂"},
+        {"click": 2, "group": "phenomenon", "content": "现象：钠沉于乙醇底部，缓慢产生气泡，钠逐渐消失"},
+        {"click": 3, "group": "inquiry", "content": "探究：乙醇与钠的反应比水与钠缓和，这说明什么？"},
+        {"click": 4, "group": "conclusion", "content": "结论：羟基中的氢不如水中的氢活泼，不能简单说乙醇电离出 H⁺"}
+      ],
+      "targets": ["T1"],
+      "revisit": true,
+      "evidence": true,
+      "problem_type": "探究性",
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "先给结构与现象，再追问，最后才出结论；关注学生是否把“置换”误读为“电离”。"
+    },
+    {
+      "no": 4,
+      "kind": "experiment",
+      "section": "探究与建构",
+      "title": "乙酸：酸性有多强？怎样用实验说话？",
+      "lead": "乙酸结构简式 CH₃COOH，官能团为羧基 —COOH。",
+      "steps": [
+        {"click": 1, "group": "phenomenon", "content": "实验：向乙酸溶液中滴加紫色石蕊，溶液变红"},
+        {"click": 2, "group": "analysis", "content": "分析：乙酸在水溶液中电离出 H⁺，具有酸性"},
+        {"click": 3, "group": "evidence", "content": "证据：乙酸能与碳酸钠反应放出 CO₂，说明酸性比碳酸强"},
+        {"click": 4, "group": "application", "content": "应用：食醋除水垢，利用的是乙酸的酸性"}
+      ],
+      "targets": ["T2"],
+      "revisit": true,
+      "evidence": true,
+      "problem_type": "探究性",
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "实验现象与分析分步出现；把“酸性比碳酸强”落到可观察的 CO₂ 证据上。"
+    },
+    {
+      "no": 5,
+      "kind": "content",
+      "section": "探究与建构",
+      "title": "酯化反应：酸脱羟基，醇脱氢",
+      "lead": "乙酸与乙醇在浓硫酸、加热条件下生成乙酸乙酯和水。",
+      "steps": [
+        {"click": 1, "group": "equation", "content": "反应：CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O"},
+        {"click": 2, "group": "condition", "content": "条件：浓硫酸作催化剂和吸水剂，反应需要加热"},
+        {"click": 3, "group": "bond", "content": "断键：乙酸脱去羟基 —OH，乙醇脱去羟基上的 H，生成水"},
+        {"click": 4, "group": "evidence", "content": "证据：可用同位素示踪验证氧原子来源，不能只凭气味判断"}
+      ],
+      "targets": ["T2", "T3"],
+      "revisit": true,
+      "evidence": true,
+      "problem_type": "诊断性",
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "化学方程式先出，条件与断键方式分步出现；提醒学生不要用“闻起来香”代替证据。"
+    },
+    {
+      "no": 6,
+      "kind": "exercise",
+      "section": "探究与建构",
+      "title": "随堂练：用结构解释性质",
+      "lead": "先写判断，再补证据。",
+      "steps": [
+        {"click": 1, "group": "q1", "content": "题1 乙醇与钠反应放出 H₂，说明乙醇中含有 —OH。"},
+        {"click": 2, "group": "q1_ans", "content": "答案：正确。羟基中的氢被钠置换，反应比水缓和。"},
+        {"click": 3, "group": "q2", "content": "题2 乙酸使紫色石蕊变红，是因为乙酸中含有 —OH。"},
+        {"click": 4, "group": "q2_ans", "content": "答案：错误。起酸性作用的是羧基 —COOH，不是羟基。"},
+        {"click": 5, "group": "q3", "content": "题3 酯化反应中，乙酸脱去羟基，乙醇脱去羟基上的氢。"},
+        {"click": 6, "group": "q3_ans", "content": "答案：正确。生成的水由乙酸的羟基和乙醇羟基上的氢结合。"}
+      ],
+      "targets": ["T1", "T2", "T3"],
+      "revisit": true,
+      "evidence": true,
+      "problem_type": "诊断性",
+      "title_pt": 30,
+      "body_pt": 20,
+      "fonts": ["微软雅黑", "Georgia"],
+      "accent": 1,
+      "has_image": false,
+      "caption_next": false,
+      "anim_kind": "appear",
+      "notes": "三题分别对应羟基、羧基、酯化断键；答案逐题独立出现。"
+    },
+    {
+      "no": 7,
+      "kind": "ending",
+      "section": "",
+      "title": "从餐桌到实验室，结构决定性质",
+      "subtitle": "下一节：官能团之间的相互影响与有机合成思路",
+      "targets": [],
+      "steps": []
+    }
+  ]
+}
